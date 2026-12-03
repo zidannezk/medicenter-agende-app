@@ -48,10 +48,21 @@ npx expo start
 
 ### Logins de teste
 
-| Perfil | O que vê |
+| Perfil | E-mail | Senha |
+|---|---|---|
+| Paciente | paciente@medicenter.demo (ou crie uma conta no app) | Medicenter@123 |
+| Recepção | recepcao@medicenter.demo | Medicenter@123 |
+| Médico | medico@medicenter.demo | Medicenter@123 |
+| Administrador (só visualiza) | admin@medicenter.demo | Medicenter@123 |
+
+## Servidor (back-end)
+
+| | |
 |---|---|
-| Paciente | Crie uma conta na tela "Criar conta" |
-| Recepção, Médico, Administrador | Use os mesmos logins da equipe do site |
+| **URL da API e do site** | https://medicenter-agende.onrender.com |
+| **Ambiente** | Demonstração (projeto acadêmico), hospedado no Render plano Free |
+
+**Limitações:** o servidor "dorme" depois de 15 minutos sem acesso, e o primeiro acesso pode levar até 1 minuto. Quando ele reinicia ou dorme, o banco volta ao estado inicial: contas e agendamentos criados nos testes podem sumir, mas as contas de demonstração acima são recriadas.
 
 ### Usar outro servidor (opcional)
 
